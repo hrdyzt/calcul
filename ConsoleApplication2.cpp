@@ -6,12 +6,14 @@ using namespace std;
 int main()
 {
     setlocale(LC_ALL, "Russian");
-    int num1, num2;
+    int num1, num2, num3;
     cout << "Привет, введите первое число: ";
     cin >> num1;
     cout << "\rПривет, введите второе число: ";
     cin >> num2;
-    cout << "\rСумма введённых чисел равна: " << num1 + num2;
+    cout << "\rПривет, введите третье число: ";
+    cin >> num3;
+    cout << "\rСумма введённых чисел равна: " << num1 + num2 + num3;
     return 0;
 
 
